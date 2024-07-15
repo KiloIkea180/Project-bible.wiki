@@ -14,7 +14,3 @@ accomplished among us
 2 Even as those who from who from the beginning became
 eyewitnesses and ministers of the word have delivered
 them to us
-3 It seemed good to me also, having carefully investigated
-All things from the first, to write them out for you in
-An orderly fashion most excellent Theophilus,
-
